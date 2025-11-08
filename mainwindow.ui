@@ -14,7 +14,7 @@
    <string>MainWindow</string>
   </property>
   <widget class="QWidget" name="centralwidget">
-   <widget class="QPlainTextEdit" name="textEdit">
+   <widget class="CodeEditor" name="textEdit">
     <property name="geometry">
      <rect>
       <x>0</x>
@@ -114,6 +114,7 @@
    <addaction name="separator"/>
    <addaction name="actionPaste"/>
    <addaction name="actionReplace"/>
+   <addaction name="actionFind"/>
    <addaction name="separator"/>
    <addaction name="actionFont"/>
    <addaction name="actionShowLineNumber"/>
@@ -292,6 +293,9 @@
    </property>
   </action>
   <action name="actionLineWrap">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
    <property name="icon">
     <iconset resource="notepad.qrc">
      <normaloff>:/img/wrap.png</normaloff>:/img/wrap.png</iconset>
@@ -304,6 +308,9 @@
    </property>
   </action>
   <action name="actionShowToolbar">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
    <property name="icon">
     <iconset resource="notepad.qrc">
      <normaloff>:/img/tool.png</normaloff>:/img/tool.png</iconset>
@@ -316,6 +323,9 @@
    </property>
   </action>
   <action name="actionShowStatusBar">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
    <property name="icon">
     <iconset resource="notepad.qrc">
      <normaloff>:/img/status.png</normaloff>:/img/status.png</iconset>
@@ -354,6 +364,9 @@
    </property>
   </action>
   <action name="actionShowLineNumber">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
    <property name="icon">
     <iconset resource="notepad.qrc">
      <normaloff>:/img/linenumber.svg</normaloff>:/img/linenumber.svg</iconset>
@@ -398,6 +411,13 @@
    </property>
   </action>
  </widget>
+ <customwidgets>
+  <customwidget>
+   <class>CodeEditor</class>
+   <extends>QPlainTextEdit</extends>
+   <header location="global">codeeditor.h</header>
+  </customwidget>
+ </customwidgets>
  <resources>
   <include location="notepad.qrc"/>
  </resources>
